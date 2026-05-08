@@ -1,0 +1,4 @@
+interface:
+  display_name: "Meeting Orchestrator"
+  short_description: "Turn meeting minutes into tasks and demos"
+  default_prompt: "Use $meeting-orchestrator to analyze these meeting minutes, create task folders, and build any clear static demo requirements."

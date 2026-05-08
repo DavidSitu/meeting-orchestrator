@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Meeting Demo</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">Prototype</p>
+        <h1>Meeting Demo</h1>
+      </div>
+      <nav class="toolbar" aria-label="Demo views">
+        <button class="segmented is-active" data-view="overview">Overview</button>
+        <button class="segmented" data-view="workflow">Workflow</button>
+        <button class="segmented" data-view="review">Review</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="summary-grid" aria-label="Summary">
+        <article class="metric">
+          <span class="metric-label">Primary goal</span>
+          <strong>Replace with meeting goal</strong>
+        </article>
+        <article class="metric">
+          <span class="metric-label">Audience</span>
+          <strong>Replace with audience</strong>
+        </article>
+        <article class="metric">
+          <span class="metric-label">Status</span>
+          <strong>Prototype</strong>
+        </article>
+      </section>
+
+      <section class="panel view is-visible" id="overview">
+        <div class="panel-heading">
+          <h2>Overview</h2>
+          <button id="primaryAction">Primary action</button>
+        </div>
+        <div class="content-grid">
+          <article>
+            <h3>Key requirement</h3>
+            <p>Replace this card with a concrete requirement from the meeting minutes.</p>
+          </article>
+          <article>
+            <h3>Decision needed</h3>
+            <p>Replace this with a review decision or open question.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel view" id="workflow">
+        <div class="panel-heading">
+          <h2>Workflow</h2>
+          <span class="badge">Local demo</span>
+        </div>
+        <ol class="steps">
+          <li><span>1</span><p>Replace with the first user step.</p></li>
+          <li><span>2</span><p>Replace with the second user step.</p></li>
+          <li><span>3</span><p>Replace with the final state or handoff.</p></li>
+        </ol>
+      </section>
+
+      <section class="panel view" id="review">
+        <div class="panel-heading">
+          <h2>Review</h2>
+          <span class="badge">Questions</span>
+        </div>
+        <form id="reviewForm">
+          <label>
+            Reviewer note
+            <textarea name="note" rows="4" placeholder="Capture feedback locally"></textarea>
+          </label>
+          <button type="submit">Save feedback</button>
+          <p class="form-status" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
